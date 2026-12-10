@@ -1,0 +1,8 @@
+*.asv
+*.autosave
+*.mex*
+slprj/
+results/*.mat
+.DS_Store
+.RData
+.Rhistory
